@@ -1,4 +1,4 @@
-A "change record" is a row in the `irontrail_changes` table.
+Note: a "change record" is simply a row in the `irontrail_changes` table.
 
 It has a `created_at` column of type `timestamp` and there's some logic on how it is populated. This logic is implemented in the [irontrail_log_row_function.sql](https://github.com/trusted/iron_trail/blob/main/lib/iron_trail/irontrail_log_row_function.sql) source file and it goes as follows:
 
