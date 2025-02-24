@@ -2,7 +2,9 @@ The `irontrail_changes` table has a column named `metadata` of type JSONB which 
 
 Metadata on the Ruby side is stored in `IronTrail::Current#metadata` hashmap and it's serialized to JSON before being sent to Postgres.
 
-You can use any key name you like, but a few names are processed in a special way by IronTrail, as listed below. Also, avoid using key names prefixed by an underscore (`_`).
+You can use any key name you like, but a few names are processed in a special way by IronTrail, see the [Special keys](#special-keys) section below. Also, avoid using key names prefixed by an underscore (`_`).
+
+## Special keys
 
 These are all metadata key names that have special meaning to IronTrail:
 
