@@ -1,4 +1,4 @@
-## Using JSON columns
+## Always use JSONB instead of JSON
 
 If you ever get a "postgres could not identify an equality operator for type json" that means you have tables with JSON columns (not JSONB). IronTrail does not and will not support that data type because it can't be compared in Postgres. Use JSONB instead or TEXT in case you have to store the JSON structure unaltered.
 
